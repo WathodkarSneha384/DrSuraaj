@@ -1,20 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import ChromiumGuide from "@/components/ChromiumGuide";
 import JsonLd from "@/components/JsonLd";
 import PageShell from "@/components/PageShell";
 
-const path = "/chromium-picolinate-insulin-sensitivity/";
+const path = "/chromium-picolinate-benefits-insulin-resistance/";
 
 export const metadata: Metadata = {
-  title: "Chromium Picolinate, Insulin & Diabetes | Dr. Suraaj",
-  description: "Does chromium picolinate help insulin sensitivity, type 2 diabetes, PCOS or weight loss? What the research shows, food sources, and safety. By Dr. Suraaj, Wakad, Pune.",
+  title: "Chromium Picolinate Benefits: Diabetes, Insulin Resistance, PCOS and Weight Loss",
+  description: "Explore chromium picolinate, its role in insulin sensitivity, diabetes, PCOS, cholesterol, appetite regulation, weight management and safety.",
   alternates: { canonical: path },
   openGraph: {
     type: "article",
-    title: "Chromium Picolinate: The Insulin Sensitivity Mineral?",
-    description: "A physician's look at chromium picolinate for blood sugar, PCOS, cravings and weight, from Dr. Suraaj Clinic, Wakad, Pune.",
+    title: "Chromium Picolinate Benefits: Diabetes, Insulin Resistance, PCOS and Weight Loss",
+    description: "Explore chromium picolinate, its role in insulin sensitivity, diabetes, PCOS, cholesterol, appetite regulation, weight management and safety.",
     url: path,
     images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "Dr. Suraaj Clinic & Advanced Wellness Center, Wakad, Pune" }],
   },
@@ -28,8 +27,8 @@ const schema = {
       "@type": ["MedicalWebPage", "Article"],
       "@id": `https://www.drsuraajclinic.com${path}#article`,
       url: `https://www.drsuraajclinic.com${path}`,
-      headline: "Chromium Picolinate: The Insulin Sensitivity Mineral – Does It Really Help Diabetes, Fat Loss and Metabolic Health?",
-      description: "What chromium picolinate is, how it may affect insulin, and what clinical research shows for diabetes, PCOS, weight and cravings.",
+      headline: "Chromium Picolinate Benefits: Diabetes, Insulin Resistance, PCOS and Weight Loss",
+      description: "Explore chromium picolinate, its role in insulin sensitivity, diabetes, PCOS, cholesterol, appetite regulation, weight management and safety.",
       image: "https://www.drsuraajclinic.com/images/dr-suraaj-portrait.jpg",
       inLanguage: "en-IN",
       datePublished: "2026-11-29",
@@ -111,7 +110,9 @@ export default function Page() {
             <p>One of its most popular supplemental forms is chromium picolinate, widely marketed for blood sugar management, insulin sensitivity, weight loss and reducing sugar cravings.</p>
             <p>But how much of this is scientifically established?</p>
             <p>The picture below is the short version. The sections after it explain what clinical research actually tells us.</p>
-            <ChromiumGuide />
+            <figure className="guide-figure">
+              <img src="/images/chromium-picolinate.jpg" alt="Chromium picolinate: insulin signaling, type 2 diabetes, PCOS, weight and cravings, food sources, and the caution with diabetes medicines" />
+            </figure>
 
             <h2 id="what-is-chromium-picolinate">1. What is chromium picolinate?</h2>
             <p>Chromium is an essential trace mineral required in very small quantities.</p>

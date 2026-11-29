@@ -36,6 +36,7 @@ RewriteRule ^(about|about-us)/?$ https://www.drsuraajclinic.com/#about [R=301,L,
 RewriteRule ^(services|our-services)/?$ https://www.drsuraajclinic.com/#services [R=301,L,NE]
 RewriteRule ^(contact|contact-us)/?$ https://www.drsuraajclinic.com/#contact [R=301,L,NE]
 RewriteRule ^category/(dr-suraajs-clinic|blog)/?$ https://www.drsuraajclinic.com/blog/ [R=301,L]
+RewriteRule ^chromium-picolinate-insulin-sensitivity/?$ https://www.drsuraajclinic.com/chromium-picolinate-benefits-insulin-resistance/ [R=301,L]
 
 # 4) Custom 404 page
 ErrorDocument 404 /404.html

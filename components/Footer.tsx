@@ -35,7 +35,7 @@ export default function Footer() {
               <li><Link href="/blog/">Health Blog</Link></li>
               <li><Link href="/type-2-diabetes-symptoms-treatment/">Type 2 Diabetes Guide</Link></li>
               <li><Link href="/triglycerides-insulin-resistance-fatty-liver/">Triglycerides Guide</Link></li>
-              <li><Link href="/chromium-picolinate-insulin-sensitivity/">Chromium Picolinate</Link></li>
+              <li><Link href="/chromium-picolinate-benefits-insulin-resistance/">Chromium Picolinate</Link></li>
               <li><Link href="/niacin-vitamin-b3/">Niacin (Vitamin B3)</Link></li>
               <li><Link href="/#credentials">Credentials</Link></li>
               <li><Link href="/#contact">Timings &amp; Map</Link></li>

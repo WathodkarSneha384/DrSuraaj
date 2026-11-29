@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import JsonLd from "@/components/JsonLd";
-import NiacinGuide from "@/components/NiacinGuide";
 import PageShell from "@/components/PageShell";
 
 const path = "/niacin-vitamin-b3/";
@@ -103,7 +102,9 @@ export default function Page() {
           <article>
             <p>Niacin, also called vitamin B3, is used by cells to make NAD (nicotinamide adenine dinucleotide) and NADP. Those molecules take part in energy production, metabolism, antioxidant defence and DNA repair.</p>
             <p>The picture below is the short version. The sections after it look at one of the most discussed questions: whether vitamin B3 is relevant to Parkinson&apos;s disease, schizophrenia and depression.</p>
-            <NiacinGuide />
+            <figure className="guide-figure">
+              <img src="/images/niacin-vitamin-b3.jpg" alt="Niacin, vitamin B3: cellular energy, NAD and NADP, lipid metabolism, DNA repair, food sources, pellagra, Hartnup disease, carcinoid syndrome, NAXE/NAXD, and physician-supervised use" />
+            </figure>
 
             <h2 id="niacin-and-brain-health">Niacin and brain health</h2>
             <p>The brain has high energy requirements. Neurons depend on mitochondrial function, cellular energy production, antioxidant defence and DNA repair. NAD, derived from vitamin B3, participates in all of these processes.</p>

@@ -3,7 +3,6 @@ import Link from "next/link";
 import Image from "next/image";
 import JsonLd from "@/components/JsonLd";
 import PageShell from "@/components/PageShell";
-import TriglyceridesGuide from "@/components/TriglyceridesGuide";
 
 const path = "/triglycerides-insulin-resistance-fatty-liver/";
 
@@ -112,7 +111,9 @@ export default function Page() {
             <p>Elevated triglycerides are commonly associated with insulin resistance, abdominal obesity, type 2 diabetes and fatty liver disease. At very high levels, they can also increase the risk of acute pancreatitis.</p>
             <p>But what exactly are triglycerides? Why do they increase? And how can we bring them down?</p>
             <p>The picture below is the short version. The sections after it explain each part.</p>
-            <TriglyceridesGuide />
+            <figure className="guide-figure">
+              <img src="/images/triglycerides.jpg" alt="Triglycerides: where they come from, insulin resistance, fasting ranges, pancreatitis risk, what helps, and when levels need urgent care" />
+            </figure>
 
             <h2 id="what-are-triglycerides">1. What are triglycerides?</h2>
             <p>Triglycerides are a type of fat (lipid) found in your bloodstream.</p>

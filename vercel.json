@@ -6,6 +6,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/chromium-picolinate-insulin-sensitivity",
+      "destination": "/chromium-picolinate-benefits-insulin-resistance/",
+      "permanent": true
+    },
+    {
+      "source": "/chromium-picolinate-insulin-sensitivity/",
+      "destination": "/chromium-picolinate-benefits-insulin-resistance/",
+      "permanent": true
+    },
+    {
       "source": "/iv",
       "has": [
         {
