@@ -208,7 +208,7 @@ export default function Page() {
             <p>As a result:</p>
             <ul className="list"><li>Muscle cells take up less glucose</li><li>The liver continues releasing glucose even when it is not required</li><li>The pancreas produces additional insulin to compensate</li><li>Over time, pancreatic beta cells may lose their ability to maintain adequate insulin production</li><li>Blood glucose levels gradually increase</li></ul>
             <p>This process can begin years before diabetes is formally diagnosed.</p>
-            <div className="callout"><strong>Clinical significance:</strong> Insulin resistance may coexist with abdominal obesity, high triglycerides, low HDL cholesterol, hypertension and fatty liver disease. These conditions often form part of a broader metabolic dysfunction.</div>
+            <div className="callout"><strong>Clinical significance:</strong> Insulin resistance may coexist with abdominal obesity, high triglycerides, low HDL cholesterol, hypertension and fatty liver disease. These conditions often form part of a broader metabolic dysfunction. <Link href="/triglycerides-insulin-resistance-fatty-liver/">Read how triglycerides fit into this picture</Link>.</div>
             <h2 id="causes-and-risk-factors-of-type-2-diabetes">Causes and risk factors of type 2 diabetes</h2>
             <p>Type 2 diabetes usually develops due to a combination of genetic, metabolic, environmental and lifestyle factors.</p>
             <p>Not everyone who develops diabetes is overweight, and not everyone with obesity develops diabetes. Individual susceptibility plays an important role.</p>

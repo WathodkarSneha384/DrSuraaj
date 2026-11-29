@@ -4,6 +4,7 @@ import Image from "next/image";
 import { CallLink, WhatsAppLink } from "@/components/ContactLinks";
 import JsonLd from "@/components/JsonLd";
 import VisitUs from "@/components/VisitUs";
+import BlogCarousel from "@/components/BlogCarousel";
 import PageShell from "@/components/PageShell";
 
 export const metadata: Metadata = {
@@ -348,6 +349,7 @@ export default function Page() {
                   <h3>Metabolic Health</h3>
                   <p>Specialist-trained care for diabetes and related conditions.</p>
                   <ul><li><Link href="/type-2-diabetes-symptoms-treatment/" style={{textDecoration: 'underline', textDecorationColor: 'var(--gold)'}}>Type 2 diabetes</Link> &amp; pre-diabetes</li><li>Cholesterol &amp; fatty liver</li><li>PCOS &amp; insulin resistance</li><li>Metabolic risk assessment</li></ul>
+                  <Link className="card-more" href="/triglycerides-insulin-resistance-fatty-liver/">Triglyceride guide →</Link>
                 </article>
                 <article className="svc">
                   <span className="tag">New</span>
@@ -579,7 +581,8 @@ export default function Page() {
                   <div className="stat-row"><span>Fasting glucose – diabetes</span><b>126 mg/dL or above</b></div>
                 </div>
               </Link>
-              <div className="center reveal" style={{marginTop: 28}}><Link className="btn btn-ghost" href="/blog/">View all articles →</Link></div>
+              <BlogCarousel />
+              <div className="center reveal" style={{marginTop: 28}}><Link className="btn btn-ghost" href="/blog/">Read more →</Link></div>
               <div className="coming reveal"><span>Coming soon:</span><span>Fatty liver (MASLD)</span><span>Insulin resistance</span><span>Diabetes diet</span><span>Thyroid health</span><span>IV therapy guide</span></div>
             </div>
           </section>
