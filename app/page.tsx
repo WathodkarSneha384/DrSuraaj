@@ -329,6 +329,22 @@ export default function Page() {
               <span aria-hidden="true">General Medicine</span><span aria-hidden="true">Diabetes &amp; Metabolic Health</span><span aria-hidden="true">Dietician &amp; Nutrition</span><span aria-hidden="true">Weight Management</span><span aria-hidden="true">IV Nutritional Therapy</span><span aria-hidden="true">IV Skin &amp; Hair Wellness</span><span aria-hidden="true">Longevity &amp; Prevention</span>
             </div>
           </div>
+          <section className="home-blogs" id="health-library">
+            <div className="wrap">
+              <div className="home-blogs-head">
+                <div>
+                  <span className="eyebrow">Health Library</span>
+                  <h2>Learn from Dr. Suraaj</h2>
+                </div>
+                <div className="consult-actions">
+                  <a className="btn btn-primary" href="https://wa.me/919371710257?text=Hi%2C%20I%20would%20like%20an%20online%20consultation" target="_blank" rel="noopener">Online consultation</a>
+                  <a className="btn btn-ghost" href="tel:+919371710257">Offline consultation</a>
+                </div>
+              </div>
+              <BlogCarousel />
+              <div className="center" style={{marginTop: 22}}><Link className="btn btn-ghost" href="/blog/">Read more →</Link></div>
+            </div>
+          </section>
           {/* Services */}
           <section id="services">
             <div className="wrap">
@@ -557,12 +573,12 @@ export default function Page() {
             </div>
           </section>
           {/* Health library */}
-          <section id="health-library" className="library">
+          <section className="library">
             <div className="wrap">
               <div className="center reveal">
                 <span className="eyebrow">Health Library</span><br />
-                <h2 className="uline">Learn from Dr. Suraaj</h2>
-                <p className="lead">Clear, evidence-based articles written by our doctor to help you understand your health.</p>
+                <h2 className="uline">Type 2 diabetes, explained</h2>
+                <p className="lead">A full guide from Dr. Suraaj, from early warning signs to long-term care.</p>
               </div>
               <Link className="article-feature reveal" href="/type-2-diabetes-symptoms-treatment/">
                 <div className="body">
@@ -581,7 +597,6 @@ export default function Page() {
                   <div className="stat-row"><span>Fasting glucose – diabetes</span><b>126 mg/dL or above</b></div>
                 </div>
               </Link>
-              <BlogCarousel />
               <div className="center reveal" style={{marginTop: 28}}><Link className="btn btn-ghost" href="/blog/">Read more →</Link></div>
               <div className="coming reveal"><span>Coming soon:</span><span>Fatty liver (MASLD)</span><span>Insulin resistance</span><span>Diabetes diet</span><span>Thyroid health</span><span>IV therapy guide</span></div>
             </div>

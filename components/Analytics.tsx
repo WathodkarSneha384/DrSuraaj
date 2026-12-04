@@ -1,7 +1,11 @@
 "use client";
 
 /**
- * Google Analytics 4 for drsuraajclinic.com (Measurement ID G-8TP7BRBYV5, stream 9787006356).
+ * Google Analytics 4 data stream
+ *   Stream name: suraajclinic.com
+ *   Stream URL: https://suraajclinic.com
+ *   Stream ID: 9787006356
+ *   Measurement ID: G-8TP7BRBYV5
  * NEXT_PUBLIC_GA_ID can override it; set it to "off" to disable tracking.
  * Tracks the actions that matter for a clinic as GA4 events:
  *   click_call, click_whatsapp, click_directions, booking_form_submit
