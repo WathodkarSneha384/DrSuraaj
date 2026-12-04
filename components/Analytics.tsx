@@ -1,7 +1,8 @@
 "use client";
 
 /**
- * Google Analytics 4 — switched on only when NEXT_PUBLIC_GA_ID is set (e.g. G-XXXXXXX).
+ * Google Analytics 4 for drsuraajclinic.com (Measurement ID G-8TP7BRBYV5, stream 9787006356).
+ * NEXT_PUBLIC_GA_ID can override it; set it to "off" to disable tracking.
  * Tracks the actions that matter for a clinic as GA4 events:
  *   click_call, click_whatsapp, click_directions, booking_form_submit
  * Mark these as "key events" in GA4 to measure calls/bookings from each page and ad.
@@ -9,7 +10,8 @@
 import Script from "next/script";
 import { useEffect } from "react";
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+const GA_ENV = process.env.NEXT_PUBLIC_GA_ID;
+const GA_ID = GA_ENV === "off" ? undefined : GA_ENV || "G-8TP7BRBYV5";
 
 declare global {
   interface Window { gtag?: (...args: unknown[]) => void }
