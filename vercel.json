@@ -181,7 +181,7 @@
       "permanent": true
     },
     {
-      "source": "/((?!google8f04545672cacb4d\\.html$).*)",
+      "source": "/((?!google8f04545672cacb4d(?:\\.html)?/?$).*)",
       "has": [
         {
           "type": "host",
@@ -357,7 +357,7 @@
       "permanent": true
     },
     {
-      "source": "/((?!google8f04545672cacb4d\\.html$).*)",
+      "source": "/((?!google8f04545672cacb4d(?:\\.html)?/?$).*)",
       "has": [
         {
           "type": "host",
@@ -522,6 +522,14 @@
     {
       "source": "/google3960f43f6420a7fc.html",
       "destination": "/google3960f43f6420a7fc/"
+    },
+    {
+      "source": "/google8f04545672cacb4d.html",
+      "destination": "/google8f04545672cacb4d/"
+    },
+    {
+      "source": "/wellness/google8f04545672cacb4d.html",
+      "destination": "/wellness/google8f04545672cacb4d/"
     }
   ]
 }

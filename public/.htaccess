@@ -20,6 +20,7 @@ RewriteRule ^skin/?$ https://www.drsuraajclinic.com/wellness/#iv-skin-hair [R=30
 RewriteCond %{HTTP_HOST} ^(www\.)?drsuraajwellness\.com$ [NC]
 RewriteRule ^book/?$ https://www.drsuraajclinic.com/wellness/#book [R=301,L,NE,QSA]
 RewriteCond %{HTTP_HOST} ^(www\.)?drsuraajwellness\.com$ [NC]
+RewriteCond %{REQUEST_URI} !^/google8f04545672cacb4d\.html$ [NC]
 RewriteRule ^ https://www.drsuraajclinic.com/wellness/ [R=301,L,QSA]
 
 # 2) One canonical address: https://www.drsuraajclinic.com (always www + HTTPS)
