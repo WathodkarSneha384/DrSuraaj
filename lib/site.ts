@@ -22,20 +22,19 @@ export const CLINIC = {
 /** Opening hours, Monday..Sunday, each day = [open, close] pairs in 24h "HH:MM" (clinic time, IST).
  *  Used for the "Open now" badge, today's hours and Google structured data. */
 export const HOURS: { day: string; slots: [string, string][] }[] = [
-  { day: "Monday", slots: [["09:30", "13:00"], ["18:30", "21:30"]] },
-  { day: "Tuesday", slots: [["09:30", "13:00"], ["18:30", "21:30"]] },
-  { day: "Wednesday", slots: [["09:30", "13:00"], ["18:30", "21:30"]] },
-  { day: "Thursday", slots: [["09:30", "13:00"], ["18:30", "21:30"]] },
-  { day: "Friday", slots: [["09:30", "13:00"], ["18:30", "21:30"]] },
-  { day: "Saturday", slots: [["09:00", "14:00"], ["18:30", "21:30"]] },
-  { day: "Sunday", slots: [["09:00", "14:00"], ["18:30", "22:00"]] },
+  { day: "Monday", slots: [["10:00", "21:30"]] },
+  { day: "Tuesday", slots: [["10:00", "21:30"]] },
+  { day: "Wednesday", slots: [["10:00", "21:30"]] },
+  { day: "Thursday", slots: [["10:00", "21:30"]] },
+  { day: "Friday", slots: [["10:00", "21:30"]] },
+  { day: "Saturday", slots: [["10:00", "21:30"]] },
+  { day: "Sunday", slots: [["10:00", "13:00"]] },
 ];
 
 /** How the timings are shown to patients (grouped). `days` are indexes into HOURS (0 = Monday). */
-export const HOURS_DISPLAY: { label: string; days: number[]; morning: string; evening: string }[] = [
-  { label: "Monday – Friday", days: [0, 1, 2, 3, 4], morning: "9:30 am – 12:30 / 1 pm", evening: "6:30 pm – 9:30 pm" },
-  { label: "Saturday", days: [5], morning: "9 am – 2 pm", evening: "6:30 pm – 9:30 pm" },
-  { label: "Sunday", days: [6], morning: "9 am – 2 pm", evening: "6:30 pm – 10 pm" },
+export const HOURS_DISPLAY: { label: string; days: number[]; hours: string }[] = [
+  { label: "Monday – Saturday", days: [0, 1, 2, 3, 4, 5], hours: "10 am – 9:30 pm" },
+  { label: "Sunday", days: [6], hours: "10 am – 1 pm" },
 ];
 
 export const toMinutes = (t: string) => {

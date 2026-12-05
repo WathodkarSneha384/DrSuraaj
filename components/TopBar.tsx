@@ -9,7 +9,7 @@ export default function TopBar({ left = "📍 Sonigara Landmark Complex, Wakad, 
           📞 <a href={`tel:${CLINIC.phoneTel}`}>{CLINIC.phoneDisplay}</a>
         </span>
         {/* Filled in with today's hours by <SiteEffects /> */}
-        <span className="hide-sm" id="todayHours">🕘 Open 7 days · Morning &amp; evening</span>
+        <span className="hide-sm" id="todayHours">🕘 Mon–Sat 10 am–9:30 pm · Sun 10 am–1 pm</span>
       </div>
     </div>
   );

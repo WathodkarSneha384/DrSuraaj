@@ -25,7 +25,7 @@ export default function VisitUs() {
           <span className="eyebrow">Visit us</span>
           <br />
           <h2 className="uline">Your visit to Dr. Suraaj Clinic</h2>
-          <p className="lead">Walk in or book ahead. Open all 7 days, mornings and evenings, in Wakad, Pune.</p>
+          <p className="lead">Walk in or book ahead. Monday to Saturday 10 am–9:30 pm, Sunday 10 am–1 pm, in Wakad, Pune.</p>
         </div>
 
         <div className="visit-grid">
@@ -37,7 +37,7 @@ export default function VisitUs() {
                 <div className="today-top">
                   Today <span className="open-badge" id="openBadge" />
                 </div>
-                <div className="today-hours" data-today-hours>Open 7 days · morning &amp; evening</div>
+                <div className="today-hours" data-today-hours>Mon–Sat 10 am – 9:30 pm</div>
               </div>
             </div>
 
@@ -73,14 +73,13 @@ export default function VisitUs() {
               <div className="week-title">Clinic timings</div>
               <table className="hours">
                 <thead>
-                  <tr><th scope="col">Day</th><th scope="col">Morning</th><th scope="col">Evening</th></tr>
+                  <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
                 </thead>
                 <tbody>
                   {HOURS_DISPLAY.map((h) => (
                     <tr key={h.label} data-days={h.days.join(" ")}>
                       <th scope="row">{h.label}</th>
-                      <td>{h.morning}</td>
-                      <td>{h.evening}</td>
+                      <td>{h.hours}</td>
                     </tr>
                   ))}
                 </tbody>

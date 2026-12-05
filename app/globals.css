@@ -385,7 +385,7 @@
     .hours-card{padding:22px 16px}
     table.hours{font-size:13px;min-width:0;table-layout:fixed}
     table.hours th,table.hours td{padding:8px 4px;white-space:normal;line-height:1.35}
-    table.hours thead th:first-child,table.hours tbody th{width:30%}
+    table.hours thead th:first-child,table.hours tbody th{width:46%}
     table.hours tr.today th::after{content:"";}
     table.hours tr.today th{box-shadow:inset 3px 0 0 var(--gold);padding-left:8px}}
   @media (prefers-reduced-motion:reduce){
