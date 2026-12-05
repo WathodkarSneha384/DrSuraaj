@@ -181,7 +181,7 @@
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/((?!google8f04545672cacb4d\\.html$).*)",
       "has": [
         {
           "type": "host",
@@ -357,7 +357,7 @@
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/((?!google8f04545672cacb4d\\.html$).*)",
       "has": [
         {
           "type": "host",
