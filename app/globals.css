@@ -613,6 +613,9 @@
 .today-ic svg{width:24px;height:24px}
 .today-top{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gold-soft)}
 .today-hours{font-size:20px;font-weight:700;line-height:1.3;margin-top:4px;white-space:pre-wrap;font-variant-numeric:lining-nums tabular-nums}
+.today-confirm{font-size:13px;margin-top:4px;color:var(--gold-soft)}
+.confirm-note{background:var(--cream);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:10px 12px;color:var(--green-900)}
+.confirm-note a{color:var(--green-700);font-weight:700;text-decoration:underline}
 .today-strip .open-badge{letter-spacing:0;text-transform:none;font-size:12px}
 .actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
 .action{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--ivory);cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s,background .25s;min-width:0}

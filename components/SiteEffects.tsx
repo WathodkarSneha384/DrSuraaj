@@ -97,7 +97,7 @@ export default function SiteEffects() {
     const badge = document.getElementById("openBadge");
     if (badge) { badge.textContent = isOpen ? "Open now" : "Closed now"; badge.classList.add(isOpen ? "open" : "closed"); }
     const th = document.getElementById("todayHours");
-    // Show today's hours exactly as written in HOURS_DISPLAY (e.g. "10 am – 9:30 pm")
+    // Show today's hours exactly as written in HOURS_DISPLAY (e.g. "9 am – 9:30 pm")
     const g = HOURS_DISPLAY.find((x) => x.days.includes(day));
     const todayText = g ? g.hours : today.map(([o, c]) => fmt(o) + " – " + fmt(c)).join("  ·  ");
     if (th) th.textContent = "🕘 Today: " + todayText.replace(/\s+·\s+/, ", ");

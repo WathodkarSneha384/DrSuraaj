@@ -25,7 +25,7 @@ export default function VisitUs() {
           <span className="eyebrow">Visit us</span>
           <br />
           <h2 className="uline">Your visit to Dr. Suraaj Clinic</h2>
-          <p className="lead">Walk in or book ahead. Monday to Saturday 10 am–9:30 pm, Sunday 10 am–1 pm, in Wakad, Pune.</p>
+          <p className="lead">Monday to Saturday 9 am–9:30 pm, Sunday 10 am–1 pm, in Wakad, Pune. Please call or WhatsApp to confirm before visiting.</p>
         </div>
 
         <div className="visit-grid">
@@ -37,7 +37,8 @@ export default function VisitUs() {
                 <div className="today-top">
                   Today <span className="open-badge" id="openBadge" />
                 </div>
-                <div className="today-hours" data-today-hours>Mon–Sat 10 am – 9:30 pm</div>
+                <div className="today-hours" data-today-hours>Mon–Sat 9 am – 9:30 pm</div>
+                <div className="today-confirm">Please call or WhatsApp to confirm before visiting</div>
               </div>
             </div>
 
@@ -84,7 +85,7 @@ export default function VisitUs() {
                   ))}
                 </tbody>
               </table>
-              <p className="hours-note">Timings may change on festivals and public holidays. Please call before visiting.</p>
+              <p className="hours-note confirm-note"><b>Confirm before visiting:</b> please <a href={`tel:${CLINIC.phoneTel}`}>call</a> or <a href={`https://wa.me/${CLINIC.whatsapp}?text=${encodeURIComponent("Hi, I would like to confirm the clinic timing before visiting")}`} target="_blank" rel="noopener">WhatsApp</a> us before you come. Timings can change on festivals and public holidays.</p>
             </div>
           </div>
 

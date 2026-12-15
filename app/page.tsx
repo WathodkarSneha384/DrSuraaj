@@ -127,7 +127,7 @@ const schema = {
             "Friday",
             "Saturday"
           ],
-          "opens": "10:00",
+          "opens": "09:00",
           "closes": "21:30"
         },
         {
@@ -252,7 +252,7 @@ const schema = {
           "name": "What are the clinic timings?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The clinic is open all 7 days. Monday to Saturday: 10 am to 9:30 pm. Sunday: 10 am to 1 pm. Timings may change on festivals, so please call +91 93717 10257 before visiting."
+            "text": "The clinic is open all 7 days. Monday to Saturday: 9 am to 9:30 pm. Sunday: 10 am to 1 pm. Please call or WhatsApp +91 93717 10257 to confirm before visiting, as timings can change on festivals and holidays."
           }
         }
       ]
@@ -596,7 +596,7 @@ export default function Page() {
                 <details><summary>Where is the clinic located?</summary>
                   <p>Shop 101, 1st Floor, Sonigara Landmark Complex, Chatrapati Chowk Road, Vishnu Dev Nagar, Wakad, Pune 411057. We see patients from Wakad, Pimple Saudagar, Hinjewadi, Tathawade, Ravet and Pimple Nilakh.</p></details>
                 <details><summary>What are the clinic timings?</summary>
-                  <p>Monday to Saturday: 10 am to 9:30 pm. Sunday: 10 am to 1 pm. See the full timetable in the <a href="#contact" style={{color: 'var(--green-700)'}}>Visit us</a> section below. Timings may change on festivals, so please call before visiting.</p></details>
+                  <p>Monday to Saturday: 9 am to 9:30 pm. Sunday: 10 am to 1 pm. See the full timetable in the <a href="#contact" style={{color: 'var(--green-700)'}}>Visit us</a> section below. Please call or WhatsApp to confirm before visiting, as timings can change on festivals and holidays.</p></details>
               </div>
             </div>
           </section>
