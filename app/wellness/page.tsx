@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import BookingForm from "@/components/BookingForm";
+import DietGuides from "@/components/DietGuides";
+import { DIET_GUIDES } from "@/lib/dietGuides";
 import { CallLink, WhatsAppLink } from "@/components/ContactLinks";
 import JsonLd from "@/components/JsonLd";
 import PageShell from "@/components/PageShell";
@@ -426,10 +428,33 @@ const schema = {
   ]
 };
 
+const dietGuidesSchema = {
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "@id": "https://www.drsuraajclinic.com/wellness/#diet-guides",
+  "name": "Healthy Asian Diet Guides for Gut Health, Weight Loss & Metabolism",
+  "description": "Dietician infographics from Dr. Suraaj Clinic & Advanced Wellness Center, Wakad, Pune: the Asian Food Culture Series and gut health food guides.",
+  "url": "https://www.drsuraajclinic.com/wellness/#diet-guides",
+  "author": { "@type": "MedicalClinic", "name": "Dr. Suraaj Clinic & Advanced Wellness Center", "url": "https://www.drsuraajclinic.com/" },
+  "image": DIET_GUIDES.map((g) => ({
+    "@type": "ImageObject",
+    "contentUrl": `https://www.drsuraajclinic.com/wellness/diet-guides/${g.slug}.webp`,
+    "thumbnailUrl": `https://www.drsuraajclinic.com/wellness/diet-guides/${g.slug}-480.webp`,
+    "name": g.title,
+    "caption": g.alt,
+    "width": g.width,
+    "height": g.height,
+    "creator": { "@type": "Organization", "name": "Dr. Suraaj Clinic & Advanced Wellness Center" },
+    "copyrightHolder": { "@type": "Organization", "name": "Dr. Suraaj Clinic & Advanced Wellness Center" },
+    "creditText": "Dr. Suraaj Clinic & Advanced Wellness Center"
+  }))
+};
+
 export default function Page() {
   return (
     <PageShell nav={[{ href: "#services", label: "Wellness Services" }, { href: "#packages", label: "Packages" }, { href: "#safety", label: "Safety" }, { href: "#areas", label: "Areas We Serve" }, { href: "/blog/", label: "Blog" }, { href: "/", label: "Physician Care" }]} cta={{ href: "#book", label: "Book Assessment" }} topLeft="📍 Sonigara Landmark Complex, Wakad · Serving Pune & PCMC">
       <JsonLd data={schema} />
+      <JsonLd data={dietGuidesSchema} />
       <main>
         <section className="w-hero"><div className="wrap">
             <div className="reveal">
@@ -451,6 +476,21 @@ export default function Page() {
               <div className="frame"><Image alt="Dr. Suraaj Gadiwadd, physician offering IV therapy and nutrition care in Wakad, Pune" src="/images/dr-suraaj-portrait.jpg" width={900} height={1200} priority /></div>
               <div className="badge-float bf-1"><i>✅</i><div>Registered with MCI<small>Reg. No. 14-52930</small></div></div>
               <div className="badge-float bf-2"><i>💻</i><div>Online nutrition consult<small>from ₹799</small></div></div>
+            </div>
+          </div></section>
+        <section id="diet-guides" className="diet-guides" aria-labelledby="diet-guides-title"><div className="wrap">
+            <div className="dg-head reveal">
+              <div>
+                <span className="eyebrow">Dietician&apos;s guides · Asian Food Culture Series</span>
+                <h2 id="diet-guides-title" className="uline">Healthy Asian Diet Guides for Gut Health, Weight Loss &amp; Metabolism</h2>
+                <p className="lead">What Japan, Korea, India and seven more Asian food cultures get right about <mark className="hl">protein, fermented foods, fibre and portion control</mark>, explained by the dietician team at our Wakad clinic.</p>
+              </div>
+              <p className="dg-note"><b>How to use these guides:</b> they show healthy eating patterns, not a prescription. At your consultation we turn them into a plan that fits Indian meals, your reports and conditions like diabetes, thyroid or PCOS.</p>
+            </div>
+            <DietGuides />
+            <div className="dg-cta reveal">
+              <p><b>Want a diet plan like this for your own meals?</b>Personalised nutrition and weight management plans from our dietician in Wakad, in clinic or online.</p>
+              <a href="#book" className="btn btn-primary" data-service="Dietician & Nutrition Plans">Book a Dietician Consultation</a>
             </div>
           </div></section>
         <section id="services"><div className="wrap">

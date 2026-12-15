@@ -827,3 +827,51 @@
   .visit-map iframe{height:300px}
   .map-card{position:static;max-width:none;border-radius:0;box-shadow:none;border-top:1px solid var(--line)}
 }
+
+/* ===== Wellness: healthy Asian diet guides gallery ===== */
+.diet-guides{background:linear-gradient(180deg,var(--ivory),var(--cream));overflow:hidden}
+.diet-guides .dg-head{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:end}
+.diet-guides .dg-head .lead{margin-top:14px}
+.dg-note{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:16px;padding:16px 18px;font-size:14.5px;color:var(--muted);box-shadow:var(--shadow)}
+.dg-note b{color:var(--green-900)}
+.dg-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:34px;flex-wrap:wrap}
+.dg-filters{display:flex;gap:8px;flex-wrap:wrap}
+.dg-chip{font:inherit;font-size:13.5px;font-weight:600;padding:9px 14px 9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--green-800);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:.25s}
+.dg-chip span{font-size:11.5px;background:var(--green-100);color:var(--green-800);border-radius:999px;padding:2px 8px}
+.dg-chip:hover{border-color:var(--gold)}
+.dg-chip.on{background:var(--green-800);border-color:var(--green-800);color:#fff}
+.dg-chip.on span{background:rgba(255,255,255,.16);color:#fff}
+.dg-arrows{display:flex;gap:8px}
+.dg-arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--green-800);font-size:26px;line-height:1;cursor:pointer;transition:.25s}
+.dg-arrows button:hover{background:var(--green-800);color:#fff;border-color:var(--green-800)}
+.dg-rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*20px)/4);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 2px 26px;scrollbar-width:thin;scrollbar-color:var(--gold-soft) transparent}
+.dg-card{scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 40px -30px rgba(18,50,39,.4);transition:transform .3s,box-shadow .3s,border-color .3s}
+.dg-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold-soft)}
+.dg-media{position:relative;display:block;padding:0;border:0;background:var(--cream);cursor:zoom-in;aspect-ratio:1/1;overflow:hidden}
+.dg-media img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s}
+.dg-card:hover .dg-media img{transform:scale(1.05)}
+.dg-badge{position:absolute;left:12px;bottom:12px;background:var(--green-900);color:#fff;font-size:12px;font-weight:700;letter-spacing:.02em;padding:6px 11px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.dg-card.gut .dg-badge{background:var(--gold);color:var(--green-900)}
+.dg-zoom{position:absolute;inset:12px 12px auto auto;background:rgba(255,255,255,.95);color:var(--green-900);font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;opacity:0;transform:translateY(6px);transition:.3s}
+.dg-card:hover .dg-zoom,.dg-media:focus-visible .dg-zoom{opacity:1;transform:none}
+.dg-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.dg-body h3{font-size:22px;line-height:1.15}
+.dg-tagline{font-size:13.5px;color:var(--gold-ink,#8a6a2c);font-weight:600;margin:0}
+.dg-plate{font-size:14px;color:var(--muted);margin:0}
+.dg-plate b{color:var(--green-900)}
+.dg-tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 0;padding:6px 0 0}
+.dg-tags li{font-size:11.5px;font-weight:600;color:var(--green-800);background:var(--green-100);border-radius:999px;padding:4px 10px}
+.dg-cta{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:8px;padding:22px 26px;border-radius:22px;background:linear-gradient(120deg,var(--green-800),var(--green-900));color:#e8efe9}
+.dg-cta p{margin:0;max-width:620px}.dg-cta b{color:#fff;font-family:var(--serif);font-size:24px;display:block;line-height:1.15;margin-bottom:4px}
+.dg-viewer{position:fixed;inset:0;z-index:300;background:rgba(10,25,19,.94);display:flex;align-items:center;justify-content:center;gap:12px;padding:20px}
+.dg-viewer figure{margin:0;display:flex;flex-direction:column;align-items:center;max-width:min(860px,100%)}
+.dg-viewer img{max-width:100%;max-height:calc(100vh - 110px);width:auto;height:auto;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6);background:#fff}
+.dg-viewer figcaption{display:flex;gap:16px;align-items:center;justify-content:space-between;width:100%;color:#e8efe9;margin-top:12px;font-size:14px}
+.dg-viewer figcaption b{font-family:var(--serif);font-size:20px;color:#fff}
+.dg-close{position:absolute;top:12px;right:18px;background:none;border:0;color:#fff;font-size:42px;line-height:1;cursor:pointer}
+.dg-nav{flex:none;width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.dg-nav:hover{background:rgba(255,255,255,.2)}
+@media (max-width:1100px){.dg-rail{grid-auto-columns:calc((100% - 2*20px)/3)}}
+@media (max-width:860px){.diet-guides .dg-head{grid-template-columns:1fr}.dg-rail{grid-auto-columns:calc((100% - 20px)/2)}}
+@media (max-width:640px){.dg-filters{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}.dg-chip{flex:none}.dg-rail{grid-auto-columns:80%;gap:14px}.dg-arrows{display:none}.dg-viewer{padding:56px 8px 12px}.dg-nav{position:absolute;bottom:14px;width:44px;height:44px}.dg-nav.prev{left:14px}.dg-nav.next{right:14px}.dg-viewer img{max-height:calc(100vh - 150px)}.dg-viewer figcaption{padding:0 60px}.dg-viewer figcaption b{font-size:16px}.dg-cta{padding:20px}}
+@media (prefers-reduced-motion:reduce){.dg-card,.dg-media img{transition:none}}
