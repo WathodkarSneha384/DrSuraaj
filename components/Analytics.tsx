@@ -1,8 +1,8 @@
 "use client";
 
 /**
- * Sends clinic actions into the Google tag data layer (GTM-NM5GR84D in app/layout.tsx).
- * The tag itself is loaded once in <head>. These events are:
+ * Sends clinic actions to Google Analytics / Tag Manager.
+ * The tags themselves are loaded by components/GoogleTags.tsx (DO NOT REMOVE). These events are:
  *   click_call, click_whatsapp, click_directions, booking_form_submit
  * Mark them as key events in Google Ads / GA4 to measure calls and bookings.
  * Set NEXT_PUBLIC_GA_ID=off to stop sending these events.

@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "node scripts/check-tags.mjs && next build && node scripts/check-tags.mjs --built",
+    "start": "next start",
+    "check-tags": "node scripts/check-tags.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

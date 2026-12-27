@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import Analytics from "@/components/Analytics";
 import FloatingContact from "@/components/FloatingContact";
+import { GoogleTagsHead, GoogleTagsNoScript } from "@/components/GoogleTags";
 import JsonLd from "@/components/JsonLd";
 import SiteEffects from "@/components/SiteEffects";
 import { CLINIC, SITE_URL } from "@/lib/site";
@@ -73,18 +74,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN" className={`${cormorant.variable} ${cormorantItalic.variable} ${manrope.variable}`}>
       <head>
-        {/* Google tag (GTM-NM5GR84D). One tag for the whole site, directly after <head>. */}
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NM5GR84D" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-window.gtag = gtag;
-gtag('js', new Date());`,
-          }}
-        />
+        {/* Google Analytics + Tag Manager. DO NOT REMOVE: see components/GoogleTags.tsx */}
+        <GoogleTagsHead />
       </head>
       <body>
+        <GoogleTagsNoScript />
         {/* If JavaScript is off, show everything that normally animates in. */}
         <noscript>
           <style>{`.reveal,.stagger>*,.creds .cred{opacity:1!important;transform:none!important}.hl{background-size:100% 38%!important}`}</style>
