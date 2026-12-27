@@ -33,6 +33,7 @@ export default function Footer() {
               <li><Link href="/#about">About the Doctor</Link></li>
               <li><Link href="/#faq">FAQs</Link></li>
               <li><Link href="/blog/">Health Blog</Link></li>
+              <li><Link href="/diet-nutrition-guides/">Diet &amp; Nutrition Guides</Link></li>
               <li><Link href="/type-2-diabetes-symptoms-treatment/">Type 2 Diabetes Guide</Link></li>
               <li><Link href="/triglycerides-insulin-resistance-fatty-liver/">Triglycerides Guide</Link></li>
               <li><Link href="/chromium-picolinate-benefits-insulin-resistance/">Chromium Picolinate</Link></li>

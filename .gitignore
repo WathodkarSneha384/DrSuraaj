@@ -3,3 +3,6 @@ node_modules
 out
 *.tsbuildinfo
 next-env.d.ts
+# Original source images (optimised copies live in public/health-guides and public/wellness/diet-guides)
+public/Diet_img/
+public/wellness/*.jpeg

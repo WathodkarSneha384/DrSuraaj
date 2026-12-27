@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import BookingForm from "@/components/BookingForm";
 import DietGuides from "@/components/DietGuides";
+import HealthGuides from "@/components/HealthGuides";
 import { DIET_GUIDES } from "@/lib/dietGuides";
 import { CallLink, WhatsAppLink } from "@/components/ContactLinks";
 import JsonLd from "@/components/JsonLd";
@@ -523,6 +524,18 @@ export default function Page() {
                 <ul><li>Suitability check by the doctor</li><li>Drip chosen from your results</li><li>Given &amp; monitored in clinic</li><li>Diet advice to go with it</li></ul>
                 <a href="#book" className="btn btn-ghost" data-service="IV therapy">Check suitability</a></div>
             </div>
+          </div></section>
+        <section id="nutrition-guides" className="diet-guides" aria-labelledby="wellness-guides-title"><div className="wrap">
+            <div className="dg-head reveal">
+              <div>
+                <span className="eyebrow">Dietician&apos;s Disease Series</span>
+                <h2 id="wellness-guides-title" className="uline">Nutrition Guides for Weight Loss, PCOS, Skin, Hair &amp; Vitamin Deficiencies</h2>
+                <p className="lead">Belly fat, insulin resistance, PCOS, menopause, gut health, acne, hair fall and low vitamin D or B12: <mark className="hl">what causes them and which foods and nutrients help</mark>.</p>
+              </div>
+              <p className="dg-note"><b>Low on a vitamin or mineral?</b> We check your reports first, then decide between diet, tablets or a doctor-prescribed IV. Never a guess.</p>
+            </div>
+            <HealthGuides place="wellness" />
+            <div className="hg-more"><Link className="btn btn-ghost" href="/diet-nutrition-guides/">See all 50 diet &amp; nutrition guides →</Link></div>
           </div></section>
         <section id="safety" className="iv"><div className="wrap">
             <div className="reveal"><span className="eyebrow">Safety first</span>

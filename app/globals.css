@@ -875,3 +875,18 @@
 @media (max-width:860px){.diet-guides .dg-head{grid-template-columns:1fr}.dg-rail{grid-auto-columns:calc((100% - 20px)/2)}}
 @media (max-width:640px){.dg-filters{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}.dg-chip{flex:none}.dg-rail{grid-auto-columns:80%;gap:14px}.dg-arrows{display:none}.dg-viewer{padding:56px 8px 12px}.dg-nav{position:absolute;bottom:14px;width:44px;height:44px}.dg-nav.prev{left:14px}.dg-nav.next{right:14px}.dg-viewer img{max-height:calc(100vh - 150px)}.dg-viewer figcaption{padding:0 60px}.dg-viewer figcaption b{font-size:16px}.dg-cta{padding:20px}}
 @media (prefers-reduced-motion:reduce){.dg-card,.dg-media img{transition:none}}
+
+/* ===== Diet & nutrition guides (hub grid) ===== */
+.dg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;padding:22px 0 10px}
+.dg-grid .dg-card{scroll-margin-top:110px}
+.dg-grid .dg-card:target{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.dg-badge{max-width:calc(100% - 24px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hg-more{display:flex;justify-content:center;margin-top:6px}
+.hg-hero{background:linear-gradient(160deg,var(--green-900),var(--green-800));color:#e8efe9;padding:70px 0 56px}
+.hg-hero h1{color:#fff;font-size:clamp(34px,5vw,56px);margin:14px 0 14px;max-width:880px}
+.hg-hero .lead{color:#d6e3dc;max-width:760px}
+.hg-hero .crumbs a{color:var(--gold-soft)}
+.hg-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hg-stats span{border:1px solid rgba(233,220,194,.35);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600}
+.hg-note{margin-top:30px;font-size:13.5px;color:var(--muted);max-width:820px}
+@media (max-width:640px){.dg-grid{grid-template-columns:1fr 1fr;gap:12px}.dg-grid .dg-body{padding:12px}.dg-grid .dg-body h3{font-size:17px}.dg-grid .dg-plate,.dg-grid .dg-tags{display:none}.dg-grid .dg-tagline{font-size:12.5px}.hg-hero{padding:46px 0 38px}}

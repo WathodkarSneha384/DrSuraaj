@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import HealthGuides from "@/components/HealthGuides";
 import Image from "next/image";
 import { CallLink, WhatsAppLink } from "@/components/ContactLinks";
 import JsonLd from "@/components/JsonLd";
@@ -575,7 +576,21 @@ export default function Page() {
                 </div>
               </Link>
               <div className="center reveal" style={{marginTop: 28}}><Link className="btn btn-ghost" href="/blog/">Read more →</Link></div>
-              <div className="coming reveal"><span>Coming soon:</span><span>Fatty liver (MASLD)</span><span>Insulin resistance</span><span>Diabetes diet</span><span>Thyroid health</span><span>IV therapy guide</span></div>
+            </div>
+          </section>
+          {/* Disease-wise diet & nutrition guides (physician conditions) */}
+          <section className="diet-guides" id="nutrition-guides" aria-labelledby="nutrition-guides-title">
+            <div className="wrap">
+              <div className="dg-head reveal">
+                <div>
+                  <span className="eyebrow">Dr. Suraaj&apos;s Disease Series</span>
+                  <h2 id="nutrition-guides-title" className="uline">Diet &amp; Nutrition Guides for Diabetes, Thyroid, BP, Heart &amp; Gut Health</h2>
+                  <p className="lead">One-page guides on the conditions we treat every day in Wakad: <mark className="hl">symptoms, causes, key nutrients and what to eat</mark>, explained by an MD physician.</p>
+                </div>
+                <p className="dg-note"><b>Not sure which applies to you?</b> Many of these conditions are linked. A consultation and simple blood tests show where to start. Call <a href="tel:+919371710257">+91 93717 10257</a>.</p>
+              </div>
+              <HealthGuides place="clinic" />
+              <div className="hg-more"><Link className="btn btn-ghost" href="/diet-nutrition-guides/">See all 50 diet &amp; nutrition guides →</Link></div>
             </div>
           </section>
           {/* FAQ (AEO: written as direct answers to real patient questions) */}
