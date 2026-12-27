@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import Logo from "./Logo";
 
-export type NavLink = { href: string; label: string };
+export type NavLink = { href: string; label: string; badge?: string };
 
 export default function Header({
   links,
@@ -14,14 +15,24 @@ export default function Header({
   cta?: NavLink;
 }) {
   const [open, setOpen] = useState(false);
+  const path = usePathname();
   const close = () => setOpen(false);
+  const label = (l: NavLink) => (
+    <>
+      {l.label}
+      {l.badge && <span className="nav-badge">{l.badge}</span>}
+    </>
+  );
   // In-page anchors ("#services") stay plain <a>; page links use <Link>.
-  const item = (l: NavLink) =>
-    l.href.startsWith("#") ? (
-      <a href={l.href} onClick={close}>{l.label}</a>
-    ) : (
-      <Link href={l.href} onClick={close}>{l.label}</Link>
+  const item = (l: NavLink) => {
+    if (l.href.startsWith("#")) return <a href={l.href} onClick={close}>{label(l)}</a>;
+    const current = l.href !== "/" && !l.href.includes("#") && path?.replace(/\/?$/, "/") === l.href;
+    return (
+      <Link href={l.href} onClick={close} className={current ? "active" : undefined} aria-current={current ? "page" : undefined}>
+        {label(l)}
+      </Link>
     );
+  };
 
   return (
     <header className="nav">

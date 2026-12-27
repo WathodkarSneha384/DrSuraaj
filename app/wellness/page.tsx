@@ -453,7 +453,7 @@ const dietGuidesSchema = {
 
 export default function Page() {
   return (
-    <PageShell nav={[{ href: "#services", label: "Wellness Services" }, { href: "#packages", label: "Packages" }, { href: "#safety", label: "Safety" }, { href: "#areas", label: "Areas We Serve" }, { href: "/blog/", label: "Blog" }, { href: "/", label: "Physician Care" }]} cta={{ href: "#book", label: "Book Assessment" }} topLeft="📍 Sonigara Landmark Complex, Wakad · Serving Pune & PCMC">
+    <PageShell nav={[{ href: "#services", label: "Wellness Services" }, { href: "#packages", label: "Packages" }, { href: "#safety", label: "Safety" }, { href: "#areas", label: "Areas" }, { href: "/blog/", label: "Blog" }, { href: "/diet-nutrition-guides/", label: "Diet Guides", badge: "New" }, { href: "/", label: "Physician Care" }]} cta={{ href: "#book", label: "Book Assessment" }} topLeft="📍 Sonigara Landmark Complex, Wakad · Serving Pune & PCMC">
       <JsonLd data={schema} />
       <JsonLd data={dietGuidesSchema} />
       <main>

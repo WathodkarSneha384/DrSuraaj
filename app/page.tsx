@@ -269,7 +269,7 @@ const schema = {
 
 export default function Page() {
   return (
-    <PageShell nav={[{ href: "#services", label: "Services" }, { href: "#general-physician", label: "General Physician" }, { href: "#about", label: "The Doctor" }, { href: "/wellness/", label: "Wellness" }, { href: "/blog/", label: "Blog" }, { href: "#contact", label: "Contact" }]} cta={{ href: "#contact", label: "Book Appointment" }}>
+    <PageShell nav={[{ href: "#services", label: "Services" }, { href: "#general-physician", label: "General Physician" }, { href: "#about", label: "The Doctor" }, { href: "/wellness/", label: "Wellness" }, { href: "/blog/", label: "Blog" }, { href: "/diet-nutrition-guides/", label: "Diet Guides", badge: "New" }, { href: "#contact", label: "Contact" }]} cta={{ href: "#contact", label: "Book Appointment" }}>
       <JsonLd data={schema} />
       <>
 

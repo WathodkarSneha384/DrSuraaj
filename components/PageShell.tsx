@@ -8,6 +8,7 @@ export const MAIN_NAV: NavLink[] = [
   { href: "/#about", label: "The Doctor" },
   { href: "/wellness/", label: "Wellness" },
   { href: "/blog/", label: "Blog" },
+  { href: "/diet-nutrition-guides/", label: "Diet Guides", badge: "New" },
   { href: "/#contact", label: "Contact" },
 ];
 
