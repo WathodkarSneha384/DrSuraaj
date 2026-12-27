@@ -28,13 +28,13 @@ export const HOURS: { day: string; slots: [string, string][] }[] = [
   { day: "Thursday", slots: [["09:00", "21:30"]] },
   { day: "Friday", slots: [["09:00", "21:30"]] },
   { day: "Saturday", slots: [["09:00", "21:30"]] },
-  { day: "Sunday", slots: [["10:00", "13:00"]] },
+  { day: "Sunday", slots: [["10:00", "13:00"], ["18:30", "21:30"]] },
 ];
 
 /** How the timings are shown to patients (grouped). `days` are indexes into HOURS (0 = Monday). */
 export const HOURS_DISPLAY: { label: string; days: number[]; hours: string }[] = [
   { label: "Monday – Saturday", days: [0, 1, 2, 3, 4, 5], hours: "9 am – 9:30 pm" },
-  { label: "Sunday", days: [6], hours: "10 am – 1 pm" },
+  { label: "Sunday", days: [6], hours: "10 am – 1 pm  ·  6:30 pm – 9:30 pm" },
 ];
 
 export const toMinutes = (t: string) => {

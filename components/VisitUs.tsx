@@ -25,7 +25,7 @@ export default function VisitUs() {
           <span className="eyebrow">Visit us</span>
           <br />
           <h2 className="uline">Your visit to Dr. Suraaj Clinic</h2>
-          <p className="lead">Monday to Saturday 9 am–9:30 pm, Sunday 10 am–1 pm, in Wakad, Pune. Please call or WhatsApp to confirm before visiting.</p>
+          <p className="lead">Monday to Saturday 9 am–9:30 pm, Sunday 10 am–1 pm and 6:30–9:30 pm, in Wakad, Pune. Please call or WhatsApp to confirm before visiting.</p>
         </div>
 
         <div className="visit-grid">
