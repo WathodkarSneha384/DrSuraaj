@@ -897,3 +897,23 @@ nav a .nav-badge{transition:transform .25s}
 nav a:hover .nav-badge{transform:translateY(-1px)}
 nav a,.nav-cta,.brand-sub{white-space:nowrap}
 @media (max-width:1400px) and (min-width:1201px){nav ul{gap:17px;font-size:14px}header.nav .wrap{gap:14px}.nav-cta{padding-inline:20px}}
+
+/* ===== Blog: ready-to-read guides (replaces "Coming next") ===== */
+.ready-wrap{margin-top:60px}
+.ready-wrap h2,.ready-all h2{font-size:clamp(28px,3.4vw,38px);margin:10px 0 6px}
+.ready-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:24px}
+.soon.ready{display:flex;flex-direction:column;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 14px 32px -26px rgba(18,50,39,.45);transition:transform .3s,box-shadow .3s,border-color .3s;font-weight:400}
+.soon.ready:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--gold-soft)}
+.soon.ready.hide{display:none}
+.ready-img{display:block;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(140deg,var(--green-800),var(--green-900));margin:0!important;letter-spacing:0!important;text-transform:none!important}
+.ready-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.soon.ready:hover .ready-img img{transform:scale(1.05)}
+.ready-img i{display:grid;place-items:center;height:100%;font-size:46px;font-style:normal}
+.ready-body{display:flex!important;flex-direction:column;gap:6px;padding:14px 16px 16px;flex:1;margin:0!important;letter-spacing:0!important;text-transform:none!important;font-size:inherit!important;color:inherit!important}
+.ready-body small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink,#8a6a2c);font-weight:700}
+.ready-body b{font-family:var(--serif);font-size:19px;line-height:1.2;color:var(--green-900);font-weight:600}
+.ready-body em{font-style:normal;font-size:13.5px;font-weight:700;color:var(--green-700);margin-top:auto;padding-top:6px}
+.ready-all{margin-top:64px}
+.ready-all-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+@media (max-width:1100px){.ready-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.ready-grid{grid-template-columns:1fr 1fr;gap:12px}.ready-body{padding:12px}.ready-body b{font-size:16px}}

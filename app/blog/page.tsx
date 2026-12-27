@@ -3,6 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 import JsonLd from "@/components/JsonLd";
 import PageShell from "@/components/PageShell";
+import HealthGuides from "@/components/HealthGuides";
+import { HEALTH_GUIDES } from "@/lib/healthGuides";
 
 export const metadata: Metadata = {
   "title": "Health Blog: Diabetes, Nutrition & Wellness | Dr. Suraaj",
@@ -135,6 +137,30 @@ const schema = {
   ]
 };
 
+const g = (slug: string) => HEALTH_GUIDES.find((x) => x.slug === slug)!;
+const guide = (slug: string, cat: string, label: string) => ({
+  href: `/diet-nutrition-guides/#${slug}`,
+  img: `/health-guides/${slug}-480.webp`,
+  alt: `${g(slug).title}: diet and nutrition guide by Dr. Suraaj Clinic`,
+  title: g(slug).title,
+  cat,
+  label,
+  cta: "Read the guide",
+});
+/** Topics once listed as "coming soon", now available as guides. */
+const READY = [
+  guide("fatty-liver-masld-diet", "diabetes", "Liver & metabolic health"),
+  guide("insulin-resistance-metabolic-syndrome-diet", "diabetes", "Diabetes & metabolic"),
+  guide("type-2-diabetes-diet-plan", "nutrition", "Diabetes diet"),
+  { href: "/wellness/#safety", img: "", alt: "", title: "IV therapy: who it helps and who should avoid it", cat: "wellness", label: "Wellness", cta: "Read on the wellness page" },
+  guide("vitamin-b12-deficiency-symptoms-foods", "nutrition", "Vitamins & minerals"),
+  guide("vitamin-d-deficiency-sunshine-vitamin", "nutrition", "Vitamins & minerals"),
+  guide("pcos-diet-hormonal-balance", "wellness", "PCOS & women's health"),
+  guide("hypothyroidism-thyroid-diet", "diabetes", "Thyroid"),
+  guide("hair-loss-alopecia-nutrition", "wellness", "Skin & hair"),
+  guide("gut-health-microbiome-diet", "gut", "Gut health"),
+];
+
 export default function Page() {
   return (
     <PageShell>
@@ -163,9 +189,27 @@ export default function Page() {
                 <div className="post-body"><small>Vitamins &amp; Minerals</small><h3>Vitamin C: The Essential Nutrient for Immunity, Heart Health and Beyond</h3><p>Vitamin C's role in immunity, iron absorption, collagen and heart health, plus the best food sources.</p><span className="meta">14 Oct 2024</span></div></a><a className="post" href="https://www.drsuraajclinic.com/the-unsung-hero-magnesiums-wicked-role-in-our-body/" data-cat="nutrition"><div className="post-art art-nutrition"><svg viewBox="0 0 24 24" aria-hidden="true"><text x={12} y={16} textAnchor="middle" fontSize={9} fontWeight={700} stroke="none" fill="currentColor">Mg</text><circle cx={12} cy={12} r={9} /></svg></div>
                 <div className="post-body"><small>Vitamins &amp; Minerals</small><h3>The Unsung Hero: Magnesium's Role in Our Body</h3><p>How magnesium supports muscles, heart rhythm, sleep and blood sugar, and how its supplement forms differ.</p><span className="meta">14 Oct 2024</span></div></a><a className="post" href="https://www.drsuraajclinic.com/the-epic-journey-of-lactobacillus-reuteri-your-guts-superhero/" data-cat="gut"><div className="post-art art-gut"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4c-3 0-4 3-2 5s6 1 6 4-5 2-5 5 4 3 6 1" /><path d="M16 4c2 1 3 3 2 5" /></svg></div>
                 <div className="post-body"><small>Gut Health</small><h3>The Epic Journey of Lactobacillus Reuteri: Your Gut's Superhero</h3><p>What this probiotic does for digestion, immunity and skin, and how to get it.</p><span className="meta">14 Oct 2024</span></div></a></div>
-            <p className="empty-msg hide" style={{marginTop: 24, color: 'var(--muted)'}}>No published articles in this topic yet. See what's coming below.</p>
-            <div className="soon-wrap reveal"><h2>Coming next</h2><p className="lead">New articles from Dr. Suraaj every one to two weeks.</p><div className="soon-grid"><div className="soon" data-cat="diabetes"><span>Coming soon</span>Fatty liver (MASLD): causes, grades &amp; reversal</div><div className="soon" data-cat="diabetes"><span>Coming soon</span>Insulin resistance: signs and tests</div><div className="soon" data-cat="nutrition"><span>Coming soon</span>Indian diabetes diet: a 7-day plan</div><div className="soon" data-cat="wellness"><span>Coming soon</span>IV therapy: who it helps and who should avoid it</div><div className="soon" data-cat="nutrition"><span>Coming soon</span>Vitamin B12 &amp; D deficiency in Pune's IT workforce</div><div className="soon" data-cat="wellness"><span>Coming soon</span>PCOS and weight: a doctor-led approach</div><div className="soon" data-cat="diabetes"><span>Coming soon</span>Thyroid problems and weight gain</div><div className="soon" data-cat="wellness"><span>Coming soon</span>Hair fall: nutrition and deficiency causes</div></div></div>
-            <Link className="sub reveal" href="/diet-nutrition-guides/" style={{marginBottom: 18}}><div><h3>New: 50 diet &amp; nutrition guides by condition</h3><p>Diabetes, thyroid, PCOS, BP, fatty liver, gut health, bones, skin, hair and vitamin deficiencies.</p></div><span className="btn btn-gold">Browse the guides →</span></Link>
+            <p className="empty-msg hide" style={{marginTop: 24, color: 'var(--muted)'}}>No articles in this topic yet. See the diet &amp; nutrition guides below.</p>
+            <div className="ready-wrap reveal">
+              <span className="eyebrow">Ready to read · Dr. Suraaj&apos;s Disease Series</span>
+              <h2>Diet &amp; nutrition guides you can read today</h2>
+              <p className="lead">One-page guides on the topics patients ask us about most: symptoms, causes, key nutrients and what to eat.</p>
+              <div className="ready-grid">
+                {READY.map((r) => (
+                  <Link key={r.href} className="soon ready" data-cat={r.cat} href={r.href}>
+                    <span className="ready-img">{r.img ? <Image src={r.img} alt={r.alt} width={480} height={510} sizes="(max-width: 640px) 100vw, 280px" /> : <i aria-hidden="true">💧</i>}</span>
+                    <span className="ready-body"><small>{r.label}</small><b>{r.title}</b><em>{r.cta} →</em></span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+            <div className="ready-all reveal">
+              <div className="ready-all-head">
+                <div><h2>All {HEALTH_GUIDES.length} diet &amp; nutrition guides</h2><p className="lead">Browse by topic: diabetes, heart, thyroid, PCOS, gut, kidney, brain, bones, skin, hair and vitamins.</p></div>
+                <Link className="btn btn-ghost" href="/diet-nutrition-guides/">Open the guides page →</Link>
+              </div>
+              <HealthGuides />
+            </div>
             <div className="sub reveal"><div><h3>Have a question about your health?</h3><p>Consult Dr. Suraaj in Wakad, or online from anywhere in Pune.</p></div>
               <a className="btn btn-gold" href="https://wa.me/919371710257?text=Hi%2C%20I%20read%20your%20health%20article%20and%20would%20like%20a%20consultation" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
           </div></section>
